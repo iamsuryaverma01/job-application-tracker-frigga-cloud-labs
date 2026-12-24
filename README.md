@@ -134,6 +134,6 @@ Codex assisted with the implementation in this project. The development conversa
 4. **Interface styling** — added responsive CSS for navigation, statistics, forms and status badges.
 5. **Project documentation** — wrote the setup guide and API reference.
 
-Code0 usage is not recorded in the available development conversation. If you also used Code0, add the actual prompts, suggestions you accepted and how you checked them before submitting the assessment.
+Code0 was not used for this project. The tasks above describe assistance from Codex.
 
 This is a single workspace for learning and local use. It does not include user accounts or access controls. Do not expose it publicly with personal data without adding appropriate security.
