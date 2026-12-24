@@ -124,15 +124,6 @@ After starting both servers, open the frontend and follow this example:
 4. Edit the application and change its status to Interview. The dashboard counts should reflect the change.
 5. Delete the example application and confirm the prompt. The total should decrease by one.
 
-## AI development experience
-
-Codex assisted with the implementation in this project. The development conversation records the following specific tasks:
-
-1. **Application planning** — outlined the features, API routes, schema and folder structure.
-2. **Backend development** — created the Express routes, Mongoose schema and database connection.
-3. **Frontend development** — created the React dashboard, application form and table.
-4. **Interface styling** — added responsive CSS for navigation, statistics, forms and status badges.
-5. **Project documentation** — wrote the setup guide and API reference.
 
 
 This is a single workspace for learning and local use. It does not include user accounts or access controls. Do not expose it publicly with personal data without adding appropriate security.
